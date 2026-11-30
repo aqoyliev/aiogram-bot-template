@@ -1,9 +1,3 @@
-from aiogram import Dispatcher
-
-from loader import dp
+# Custom filters go here. Example:
 # from .is_admin import AdminFilter
-
-
-if __name__ == "filters":
-    #dp.filters_factory.bind(is_admin)
-    pass
+# and use it on a handler: @router.message(AdminFilter())

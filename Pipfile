@@ -4,10 +4,13 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
-aiogram = "~=2.14"
-environs = "~=8.0.0"
+aiogram = {version = "~=3.34.0", extras = ["redis"]}
+pydantic-settings = "~=2.16.3"
 
 [dev-packages]
+ruff = "~=0.17.6"
+pytest = "~=9.2.0"
+fakeredis = "~=2.41.0"
 
 [requires]
-python_version = "3.9"
+python_version = "3.14"

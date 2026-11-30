@@ -1,6 +1,9 @@
 import logging
 
-logging.basicConfig(format=u'%(filename)s [LINE:%(lineno)d] #%(levelname)-8s [%(asctime)s]  %(message)s',
-                    level=logging.INFO,
-                    # level=logging.DEBUG,  # Можно заменить на другой уровень логгирования.
-                    )
+LOG_FORMAT = "%(filename)s [LINE:%(lineno)d] #%(levelname)-8s [%(asctime)s]  %(message)s"
+
+logging.basicConfig(
+    format=LOG_FORMAT,
+    level=logging.INFO,
+    # level=logging.DEBUG,  # Switch to another logging level if needed
+)

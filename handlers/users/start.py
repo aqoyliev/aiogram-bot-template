@@ -1,9 +1,9 @@
-from aiogram import types
-from aiogram.dispatcher.filters.builtin import CommandStart
+from aiogram import Router, types
+from aiogram.filters import CommandStart
 
-from loader import dp
+router = Router(name="start")
 
 
-@dp.message_handler(CommandStart())
+@router.message(CommandStart())
 async def bot_start(message: types.Message):
     await message.answer(f"Hello, {message.from_user.full_name}!")

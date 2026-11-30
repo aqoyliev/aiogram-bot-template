@@ -1,9 +1,10 @@
-from aiogram import types
+from aiogram import F, Router, types
+from aiogram.filters import StateFilter
 
-from loader import dp
+router = Router(name="echo")
 
 
 # Echo bot
-@dp.message_handler(state=None)
+@router.message(StateFilter(None), F.text)
 async def bot_echo(message: types.Message):
     await message.answer(message.text)

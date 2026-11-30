@@ -1,3 +1,10 @@
-from . import help
-from . import start
-from . import echo
+from aiogram import Router
+
+from . import echo, help, start
+
+router = Router(name="users")
+router.include_routers(
+    help.router,
+    start.router,
+    echo.router,  # last: catches every text message
+)

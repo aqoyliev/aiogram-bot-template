@@ -1,3 +1,2 @@
-aiogram~=2.25
-environs~=8.0.0
-marshmallow<4  # environs 8.0.0 is incompatible with marshmallow 4.x (it removed __version__)
+aiogram[redis]~=3.34.0
+pydantic-settings~=2.16.3
